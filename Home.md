@@ -3,6 +3,8 @@
 # 用户登出
 # 用户基本信增删改查
 # token生成
+`getToken`
+
 `getToken()
 
 request:
