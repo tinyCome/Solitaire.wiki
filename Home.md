@@ -3,8 +3,7 @@
 # 用户登出
 # 用户基本信增删改查
 # token生成
-`
-getToken()
+`getToken()
 
 request:
 notify_url:
@@ -16,11 +15,9 @@ return:
 "state":"1"
 "msg":"ok"
 "data":{"token":"a12334b2323232"}
-}
-`
+}`
 # 系统校验
-`
-checkToken()
+`checkToken()
 request:
 {
 "token":
@@ -32,7 +29,6 @@ return:
 "state":"1"
 "msg":"ok"
 "data":{}
-}
-`
+}`
 
 
